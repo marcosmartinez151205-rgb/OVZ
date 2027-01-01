@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+
+# Compilados y paquetes
+dist/
+out/
+*.zip
+
+# Logs
+*.log
+
+# Grabaciones
+*.webm
+*.mp4
+*.mkv
+
+# Sistema y editores
+*.lnk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
